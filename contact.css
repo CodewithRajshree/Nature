@@ -1,0 +1,59 @@
+
+:root {
+    --bg: #F2F7F4;
+    --tint: #DCEADF;
+    --text: #214E34;
+    --muted: #52685A;
+    --line: #B8CDBD;
+    --green: #2D6A4F;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+}
+
+body {
+    padding-top: 20px;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h2 {
+    font-weight: 600;
+    color: #1B3022;
+}
+
+.label {
+    color: var(--green);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.form-control {
+    background: white;
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    background: white;
+    color: var(--text);
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.2);
+}
+
+.btn-primary {
+    background-color: #214E34;
+    border-color: #214E34;
+    border-radius: 8px;
+    padding: 10px 25px;
+}
+
+.btn-primary:hover {
+    background-color: #2D6A4F;
+    border-color: #2D6A4F;
+}
